@@ -1,3 +1,5 @@
+List of possible events on the system as well as the reaction on the application components.
+
 |Possible events|BackEnd reaction|FrontEnd reaction|
 |-------------|-------------|-------------|
 |Add song|Notify added song|Request playlist|
